@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-This project analyzes oil and gas production performance using the Volve field dataset from Norway.
+This project explores oil and gas production performance using the Volve field dataset from Norway, focusing on well 15/9-F-11.
 
-The main objective is to explore production trends, investigate relationships between operational variables, and evaluate the performance of a machine learning model for oil production prediction.
+The analysis aims to identify production trends, examine relationships between operational variables, and evaluate the ability of a Multiple Linear Regression model to predict daily oil production.
+
+Special attention is given to time-based model validation to assess how well the model generalizes to future production data.
 
 ## Dataset
 
@@ -74,9 +76,12 @@ The time-based evaluation revealed poor generalization to future observations.
 
 ## Repository Contents
 
-- `01_Volve_Data_Exploration.ipynb` — Data analysis and modeling notebook.
+- `01_Volve_Data_Exploration.ipynb` — Data exploration, statistical analysis, and machine learning.
 - `README.md` — Project documentation.
-- `Volve-production-data.xlsx` — Original dataset (not necessarily included in the public repository).
+- `images/` — Project visualizations.
+- `.gitignore` — Files excluded from version control.
+
+**Note:** The original Excel dataset is not included in this repository.
 
 ## Conclusion
 
