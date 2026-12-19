@@ -1,0 +1,5 @@
+# Ignore raw Excel dataset
+*.xlsx
+
+# Ignore Jupyter temporary files
+.ipynb_checkpoints/
