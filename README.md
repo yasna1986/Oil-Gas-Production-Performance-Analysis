@@ -83,3 +83,16 @@ The time-based evaluation revealed poor generalization to future observations.
 This project demonstrates an end-to-end data analysis workflow for oil and gas production data, from exploratory analysis to statistical modeling and time-based evaluation.
 
 The results highlight the importance of operational variables and temporal validation when developing predictive models for production performance.
+## Data Visualizations
+
+### 1. Annual Oil Production Trend
+
+![Annual Oil Production](images/oil_production_trend.png)
+
+### 2. Annual Water Cut Trend
+
+![Annual Water Cut](images/water_cut_trend.png)
+
+### 3. Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
